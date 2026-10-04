@@ -1,107 +1,108 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=SF+Pro+Display&weight=600&size=34&pause=1200&color=58A6FF&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+Rajat+Malik;Full-Stack+%26+Distributed+Systems+Engineer;Building+AI-powered+software;Always+learning.+Always+building." alt="Hi, I'm Rajat Malik" />
+# Rajat Malik
+
+<strong>Software Engineer · Distributed Systems · Backend Infrastructure · Applied AI</strong>
 
 <p>
   <a href="https://linkedin.com/in/rjmdhiraj"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://rajat-dev-delta.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/rjmdhiraj"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://rajat-dev-delta.vercel.app/RajatMalik.pdf"><img src="https://img.shields.io/badge/Resume-PDF-B91C1C?style=flat&logo=adobeacrobatreader&logoColor=white" alt="Resume PDF" /></a>
 </p>
 
-<p><em>I design and build reliable systems for real-world problems.</em></p>
+<em>I design and build reliable systems for real-world problems.</em>
 
 </div>
 
 ---
 
-## 👋 About Me
+## About Me
 
-I’m a software engineer focused on full-stack product development, backend engineering, distributed systems, cloud infrastructure, observability, and applied AI.
+I’m a software engineer focused on backend engineering, distributed systems, cloud infrastructure, observability, and applied AI. I enjoy turning complex ideas into software that is understandable, testable, and dependable in production.
 
-I enjoy turning complex ideas into software that is understandable, testable, and dependable in production.
+I work across the stack when needed, but I’m especially interested in clear interfaces, predictable failure handling, measurable performance, and systems that remain easy to operate as they grow.
 
 ```cpp
 class Rajat {
 public:
-    vector<string> focus = {
+    std::vector<std::string> focus = {
         "Distributed Systems",
-        "Frontend Development",
         "Backend Engineering",
         "Cloud Infrastructure",
         "Applied AI"
     };
 
-    vector<string> languages = {
+    std::vector<std::string> languages = {
         "C++",
         "Python",
         "TypeScript",
         "JavaScript"
     };
 
-    string currently =
+    std::string currently =
         "Building reliable systems that solve real problems.";
 };
 ```
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### [RecoverX](https://github.com/rjmdhiraj/recoverx)
-
-Autonomous payment-recovery intelligence with deterministic financial guardrails, idempotent execution, policy enforcement, and audit logging.
-
-`TypeScript` `Python` `PostgreSQL` `AI` `Distributed Systems`
-
-</td>
 <td width="50%" valign="top">
 
 ### [SignalForge](https://github.com/rjmdhiraj/SignalForge)
 
-Real-time voice AI technical interviewer with a polished frontend, adaptive questioning, resume and GitHub context, RBAC, and structured candidate evaluation.
+Real-time AI technical interviewer with adaptive questioning, voice streaming, RBAC, and structured candidate evaluation.
 
-`TypeScript` `React` `Bun` `WebSockets` `PostgreSQL`
+**Focus:** TypeScript · React · WebRTC/WebSockets · PostgreSQL · AI APIs
+
+</td>
+<td width="50%" valign="top">
+
+### [RecoverX](https://github.com/rjmdhiraj/recoverx)
+
+Payment-recovery system built around deterministic policies, idempotent execution, audit logging, and safe automation.
+
+**Focus:** TypeScript · Python · PostgreSQL · Distributed Systems
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [microinsight](https://github.com/rjmdhiraj/microinsight)
+### [Interview Reconciliation](https://github.com/rjmdhiraj/interview-reconciliation)
 
-AI-powered observability and root-cause analysis platform for detecting anomalies and diagnosing failures across microservices.
+Event-reconciliation service with idempotent processing, deterministic ordering, conflict resolution, and state replay.
 
-`TypeScript` `Microservices` `Observability` `AI`
+**Focus:** Node.js · PostgreSQL · Prisma · Event Processing
 
 </td>
 <td width="50%" valign="top">
 
-### [interview-reconciliation](https://github.com/rjmdhiraj/interview-reconciliation)
+### [AuraMail](https://github.com/rjmdhiraj/auramail)
 
-Event reconciliation system with idempotent processing, deterministic ordering, conflict resolution, and state replay.
+Voice-based email system designed for hands-free use and accessibility, integrating speech recognition, Gmail workflows, and ARIA-first interfaces.
 
-`JavaScript` `Node.js` `PostgreSQL` `Prisma`
+**Focus:** JavaScript · React · Flask · Whisper · Gmail API
 
 </td>
 </tr>
 </table>
 
-## 🧠 Engineering Principles
+## Engineering Principles
 
 <table>
 <tr>
-<td>🔒 <strong>Safety first</strong><br />Critical actions require explicit policy and validation.</td>
-<td>♻️ <strong>Idempotent by design</strong><br />Retries should be safe and predictable.</td>
+<td><strong>Safety first</strong><br />Critical actions require explicit policy and validation.</td>
+<td><strong>Idempotent by design</strong><br />Retries should be safe and predictable.</td>
 </tr>
 <tr>
-<td>📈 <strong>Observable systems</strong><br />Important behavior should be measurable and diagnosable.</td>
-<td>🧪 <strong>Proof over promises</strong><br />Benchmarks, tests, and reproducible demos matter.</td>
+<td><strong>Observable systems</strong><br />Important behavior should be measurable and diagnosable.</td>
+<td><strong>Proof over promises</strong><br />Benchmarks, tests, and reproducible demos matter.</td>
 </tr>
 </table>
 
-## 🛠️ Technical Stack
+## Technical Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,python,typescript,javascript,nodejs,react,postgres,mongodb,redis,docker,kubernetes,linux,git,aws" alt="C++, Python, TypeScript, JavaScript, Node.js, React, PostgreSQL, MongoDB, Redis, Docker, Kubernetes, Linux, Git, AWS" />
@@ -109,35 +110,29 @@ Event reconciliation system with idempotent processing, deterministic ordering, 
 
 | Area | Tools |
 | --- | --- |
-| Languages | C++, Python, TypeScript, JavaScript |
-| Frontend | React, TypeScript, Tailwind CSS, responsive and accessible UI |
+| Languages | C++, Python, TypeScript, JavaScript, SQL, Java |
 | Backend | Node.js, Express, REST APIs, WebSockets, Prisma |
 | Data | PostgreSQL, MongoDB, Redis |
 | Infrastructure | Docker, Kubernetes, Linux, AWS, GitHub Actions |
-| AI | LLM applications, AI agents, RAG, speech interfaces, evaluation pipelines |
+| AI systems | LLM applications, speech interfaces, RAG, evaluation pipelines |
 
-## 🌱 Currently
+## Highlights
 
-- Deepening my knowledge of distributed systems and scalability
-- Practicing system design and reliability engineering
-- Building backend and AI infrastructure projects
-- Contributing to open-source software
+- LeetCode Guardian — top 0.6% globally, with 400+ problems solved
+- IEEE research paper accepted for presentation on an AI-powered voice-enabled email system
+- Interested in distributed systems, backend infrastructure, reliability engineering, and applied AI
 
-## 📊 GitHub Activity
+## Currently Building
 
-<div align="center">
+- Scalable distributed systems and system design knowledge
+- Reliability, observability, and performance engineering skills
+- Backend and AI infrastructure projects
+- Open-source software with reproducible setup and documentation
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rjmdhiraj&theme=github_dark" alt="Rajat's GitHub activity summary" />
+## One More Thing… Let’s Connect
 
-</div>
+I’m interested in backend engineering, distributed systems, AI infrastructure, and thoughtful open-source collaboration.
 
+[LinkedIn](https://linkedin.com/in/rjmdhiraj) · [Portfolio](https://rajat-dev-delta.vercel.app) · [Resume](https://rajat-dev-delta.vercel.app/RajatMalik.pdf)
 
-## 🤝 Let’s Connect
-
-I’m interested in backend engineering, distributed systems, AI infrastructure, and open-source collaboration.
-
-- [LinkedIn](https://linkedin.com/in/rjmdhiraj)
-- [Portfolio](https://rajat-dev-delta.vercel.app)
-- [GitHub](https://github.com/rjmdhiraj)
-
-If one of my projects is useful, consider starring it, trying it locally, or opening an issue with feedback.
+I value simple designs, explicit trade-offs, measurable results, and software that is easy to operate when things go wrong.
