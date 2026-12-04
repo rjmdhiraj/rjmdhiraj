@@ -18,7 +18,7 @@
 
 ## About Me
 
-I’m a software engineer focused on backend engineering, distributed systems, cloud infrastructure, observability, and applied AI. I enjoy turning complex ideas into software that is understandable, testable, and dependable in production.
+I’m an aspiring software engineer focused on backend engineering, distributed systems, cloud infrastructure, observability, and applied AI. I enjoy turning complex ideas into software that is understandable, testable, and dependable in production.
 
 I work across the stack when needed, with particular interest in clear interfaces, predictable failure handling, measurable performance, and systems that remain easy to operate as they grow.
 
