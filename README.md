@@ -2,49 +2,131 @@
 
 # Rajat Malik
 
-**Software Engineer at Apple · Distributed Systems · Backend Infrastructure · Applied AI**
+<strong>Software Engineer at Apple · Distributed Systems · Backend Infrastructure · Applied AI</strong>
 
-I build reliable backend systems and tools for observability, data, and AI.
+<p>
+  <a href="https://linkedin.com/in/rjmdhiraj"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://rajat-dev-delta.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://rajat-dev-delta.vercel.app/RajatMalik.pdf"><img src="https://img.shields.io/badge/Resume-PDF-B91C1C?style=flat&logo=adobeacrobatreader&logoColor=white" alt="Resume PDF" /></a>
+</p>
 
-[LinkedIn](https://linkedin.com/in/rjmdhiraj) · [Portfolio](https://rajat-dev-delta.vercel.app) · [Resume](https://rajat-dev-delta.vercel.app/RajatMalik.pdf)
+<em>I build reliable systems for real-world problems.</em>
 
 </div>
 
-## Selected Work
+---
 
-### [MicroInsight](https://github.com/rjmdhiraj/microinsight) · Observability and incident diagnosis
-An OpenTelemetry-based observability platform using ClickHouse and PostgreSQL, with explainable root-cause analysis and multi-tenant isolation.
+## About Me
 
-[Source](https://github.com/rjmdhiraj/microinsight) · [v1.0.0 release](https://github.com/rjmdhiraj/microinsight/releases/tag/v1.0.0) · [CI workflow](https://github.com/rjmdhiraj/microinsight/actions/workflows/ci.yml)
+I’m a software engineer focused on backend engineering, distributed systems, cloud infrastructure, observability, and applied AI. I enjoy turning complex ideas into software that is understandable, testable, and dependable in production.
 
-### [QuorumKV](https://github.com/rjmdhiraj/quorumkv) · Distributed storage
-A C++20 key-value store exploring Raft consensus, durable write-ahead logging, snapshots, sharding, and failure injection.
+I work across the stack when needed, with particular interest in clear interfaces, predictable failure handling, measurable performance, and systems that remain easy to operate as they grow.
 
-### [RecoverX](https://github.com/rjmdhiraj/recoverx) · Safe payment recovery
-A payment-recovery system where AI proposes actions and deterministic policies govern execution, with idempotency and audit logging.
+```cpp
+class Rajat {
+public:
+    std::vector<std::string> focus = {
+        "Distributed Systems",
+        "Backend Engineering",
+        "Cloud Infrastructure",
+        "Applied AI"
+    };
 
-[Source](https://github.com/rjmdhiraj/recoverx) · [Product walkthrough](https://github.com/user-attachments/assets/aaba637d-a5fe-4fa7-a73f-a745616d26b3)
+    std::vector<std::string> languages = {
+        "C++",
+        "Python",
+        "TypeScript",
+        "JavaScript"
+    };
 
-### [Interview Reconciliation](https://github.com/rjmdhiraj/interview-reconciliation) · Reliable event processing
-A reconciliation service for duplicate and out-of-order events, with deterministic conflict resolution and replayable state.
+    std::string currently =
+        "Building reliable systems that solve real problems.";
+};
+```
 
-## Engineering Focus
+## Featured Projects
 
-- **Correctness:** explicit invariants, idempotency, predictable failure handling
-- **Operability:** useful telemetry, diagnosable behavior, reproducible setup
-- **Evaluation:** measure system behavior and document trade-offs
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [MicroInsight](https://github.com/rjmdhiraj/microinsight)
+
+OpenTelemetry-based observability platform using ClickHouse and PostgreSQL, with explainable root-cause analysis and multi-tenant isolation.
+
+**Evidence:** [v1.0.0 release](https://github.com/rjmdhiraj/microinsight/releases/tag/v1.0.0) · [CI](https://github.com/rjmdhiraj/microinsight/actions/workflows/ci.yml)
+
+</td>
+<td width="50%" valign="top">
+
+### [QuorumKV](https://github.com/rjmdhiraj/quorumkv)
+
+C++20 distributed key-value store exploring Raft consensus, durable write-ahead logging, snapshots, sharding, and failure injection.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [RecoverX](https://github.com/rjmdhiraj/recoverx)
+
+Payment-recovery system where AI proposes actions and deterministic policies govern execution, with idempotency and audit logging.
+
+**Demo:** [Product walkthrough](https://github.com/user-attachments/assets/aaba637d-a5fe-4fa7-a73f-a745616d26b3)
+
+</td>
+<td width="50%" valign="top">
+
+### [Interview Reconciliation](https://github.com/rjmdhiraj/interview-reconciliation)
+
+Event-reconciliation service for duplicate and out-of-order events, with deterministic conflict resolution and replayable state.
+
+</td>
+</tr>
+</table>
+
+## Engineering Principles
+
+<table>
+<tr>
+<td><strong>Safety first</strong><br />Critical actions require explicit policy and validation.</td>
+<td><strong>Idempotent by design</strong><br />Retries should be safe and predictable.</td>
+</tr>
+<tr>
+<td><strong>Observable systems</strong><br />Important behavior should be measurable and diagnosable.</td>
+<td><strong>Evidence over claims</strong><br />Releases, CI, benchmarks, and reproducible demos make work easier to evaluate.</td>
+</tr>
+</table>
+
+## Technical Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,python,typescript,javascript,nodejs,react,postgres,mongodb,redis,docker,kubernetes,linux,git,aws" alt="C++, Python, TypeScript, JavaScript, Node.js, React, PostgreSQL, MongoDB, Redis, Docker, Kubernetes, Linux, Git, AWS" />
+</p>
+
+| Area | Tools |
+| --- | --- |
+| Languages | C++, Python, TypeScript, JavaScript, SQL, Java |
+| Backend | Node.js, Express, REST APIs, WebSockets, Prisma |
+| Data | PostgreSQL, MongoDB, Redis, ClickHouse |
+| Infrastructure | Docker, Kubernetes, Linux, AWS, GitHub Actions, OpenTelemetry |
+| AI systems | LLM applications, speech interfaces, RAG, evaluation pipelines |
 
 ## Highlights
 
 - [LeetCode Guardian](https://leetcode.com/u/rjmdhiraj/) · 663+ problems solved
 - IEEE research paper accepted for presentation on an AI-powered voice-enabled email system · [AuraMail project](https://github.com/rjmdhiraj/auramail)
 
-## Technical Focus
+## Currently Building
 
-**Languages:** C++, Python, TypeScript, JavaScript, SQL  
-**Systems:** PostgreSQL, ClickHouse, Redis, OpenTelemetry, Docker, Linux, AWS  
-**Areas:** distributed systems, backend services, observability, applied AI
+- Distributed systems and backend infrastructure
+- Reliability, observability, and performance engineering
+- AI systems with clear evaluation and safe execution
 
----
+## One More Thing… Let’s Connect
 
-I’m interested in backend engineering, distributed systems, reliability, and AI infrastructure. I value clear trade-offs, measurable results, and software that stays understandable when things go wrong.
+I’m interested in backend engineering, distributed systems, AI infrastructure, and thoughtful open-source collaboration.
+
+[LinkedIn](https://linkedin.com/in/rjmdhiraj) · [Portfolio](https://rajat-dev-delta.vercel.app) · [Resume](https://rajat-dev-delta.vercel.app/RajatMalik.pdf)
+
+I value simple designs, explicit trade-offs, measurable results, and software that is easy to operate when things go wrong.
