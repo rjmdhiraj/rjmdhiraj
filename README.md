@@ -10,7 +10,7 @@
   <a href="https://rajat-dev-delta.vercel.app/RajatMalik.pdf"><img src="https://img.shields.io/badge/Resume-PDF-B91C1C?style=flat&logo=adobeacrobatreader&logoColor=white" alt="Resume PDF" /></a>
 </p>
 
-<em>I build reliable systems for real-world problems.</em>
+<em>I build backend systems with clear failure handling, observable behavior, and repeatable results.</em>
 
 </div>
 
@@ -63,6 +63,8 @@ OpenTelemetry-based observability platform using ClickHouse and PostgreSQL, with
 
 C++20 distributed key-value store exploring Raft consensus, durable write-ahead logging, snapshots, sharding, and failure injection.
 
+**Proof:** [Performance benchmark](https://github.com/rjmdhiraj/quorumkv#performance-benchmarks) · [Build and test](https://github.com/rjmdhiraj/quorumkv#build-and-test)
+
 </td>
 </tr>
 <tr>
@@ -80,6 +82,8 @@ Payment-recovery system where AI proposes actions and deterministic policies gov
 ### [Interview Reconciliation](https://github.com/rjmdhiraj/interview-reconciliation)
 
 Event-reconciliation service for duplicate and out-of-order events, with deterministic conflict resolution and replayable state.
+
+**Proof:** [Test instructions](https://github.com/rjmdhiraj/interview-reconciliation#13-running-tests) · [Replay design](https://github.com/rjmdhiraj/interview-reconciliation#15-replay-mechanism)
 
 </td>
 </tr>
@@ -117,11 +121,11 @@ Event-reconciliation service for duplicate and out-of-order events, with determi
 - [LeetCode Guardian](https://leetcode.com/u/rjmdhiraj/) · 663+ problems solved
 - IEEE research paper accepted for presentation on an AI-powered voice-enabled email system · [AuraMail project](https://github.com/rjmdhiraj/auramail)
 
-## Currently Building
+## Current Focus
 
-- Distributed systems and backend infrastructure
-- Reliability, observability, and performance engineering
-- AI systems with clear evaluation and safe execution
+- Distributed systems: consensus, event ordering, and replayable state
+- Reliability: observability, predictable failure handling, and measurable performance
+- Applied AI: evaluation and deterministic execution guardrails
 
 ## One More Thing… Let’s Connect
 
