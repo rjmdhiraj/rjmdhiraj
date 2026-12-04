@@ -2,7 +2,7 @@
 
 # Rajat Malik
 
-<strong>Aspiring Software Engineer · Backend & Distributed Systems · Open to SDE opportunities</strong>
+<strong>Software Engineer · Backend & Distributed Systems · Open to SDE opportunities</strong>
 
 <p>
   <a href="https://linkedin.com/in/rjmdhiraj"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -18,7 +18,7 @@
 
 ## About Me
 
-I’m an aspiring software engineer focused on backend engineering, distributed systems, cloud infrastructure, observability, and applied AI. I enjoy turning complex ideas into software that is understandable, testable, and dependable in production.
+I’m a software engineer focused on backend engineering, distributed systems, cloud infrastructure, observability, and applied AI. I enjoy turning complex ideas into software that is understandable, testable, and dependable in production.
 
 I work across the stack when needed, with particular interest in clear interfaces, predictable failure handling, measurable performance, and systems that remain easy to operate as they grow.
 
