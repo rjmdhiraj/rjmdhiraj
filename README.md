@@ -2,7 +2,7 @@
 
 # Rajat Malik
 
-<strong>Software Engineer at Apple · Distributed Systems · Backend Infrastructure · Applied AI</strong>
+<strong>Aspiring Software Engineer · Backend & Distributed Systems · Open to SDE opportunities</strong>
 
 <p>
   <a href="https://linkedin.com/in/rjmdhiraj"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
